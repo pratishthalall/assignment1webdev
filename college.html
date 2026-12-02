@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>college event</title>
+</head>
+<body>
+    <header>
+        <h1>College Event</h1>
+    </header>
+    <nav> 
+       <a href="about.html">About</a> 
+       <a href="registration.html">Registration</a> 
+        <a href="event.html">Event</a> 
+        <a href="home.html">Home</a>  
+        <a href="schedule.html">Schedule</a> 
+    </nav>
+    <ul>
+        <li>Dance competition</li>
+        <li>Music competition</li>  
+        <li>Drama competition</li>
+    </ul>
+    <table border="1">
+        <tr>
+            <th>Event</th>
+            <th>Date</th>
+            <th>Time</th>
+        <th>venue</th>
+        </tr>
+        <tr>
+            <td>Dance competition</td>
+            <td>8th</td>
+            <td>10:00 AM</td>
+            <td> auditorium</td>    
+        </tr>
+        <tr>
+            <td>Music competition</td>
+            <td>9th</td>
+            <td>2:00 PM</td>
+            <td> concert hall</td>
+        </tr>
+        <tr>
+            <td>Drama competition</td>
+            <td>10th</td>
+            <td>4:00 PM</td>
+            <td> theatre</td>
+        </tr>
+    </table>
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"><br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+        <label for="event">Select Event:</label>
+        <select id="event" name="event">
+            <option value="dance">Dance competition</option>
+            <option value="music">Music competition</option>
+            <option value="drama">Drama competition</option>
+        </select><br><br>
+        <label for="gender">Gender:</label>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br><br>
+        <label for="phone number">Phone Number:</label>
+        <input type="tel" id="phone" name="phone"><br><br>
+            <label for="message">Message:</label>
+            <textarea id="message" name="message"></textarea><br><br>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+    </form>
+    <img src="IMAGE.jpg" alt="college event">
+</body>
+</html>
